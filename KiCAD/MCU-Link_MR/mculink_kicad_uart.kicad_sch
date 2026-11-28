@@ -3094,7 +3094,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "McuOnEclipse:SOT-363_SC-70-6"
 			(at 54.61 59.69 0)
 			(effects
 				(font
@@ -3903,7 +3903,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "McuOnEclipse:SOT-363_SC-70-6"
 			(at 54.61 97.79 0)
 			(effects
 				(font
@@ -5558,7 +5558,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "McuOnEclipse:SOT-363_SC-70-6"
 			(at 53.34 185.42 0)
 			(effects
 				(font
@@ -6304,7 +6304,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "McuOnEclipse:SOT-363_SC-70-6"
 			(at 54.61 140.97 0)
 			(effects
 				(font
