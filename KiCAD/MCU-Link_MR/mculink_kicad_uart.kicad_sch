@@ -3416,7 +3416,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF 25V"
+		(property "Value" "100nF >=16V"
 			(at 43.18 30.226 90)
 			(effects
 				(font
@@ -3575,7 +3575,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF 25V"
+		(property "Value" "100nF >=16V"
 			(at 63.5 27.6606 90)
 			(effects
 				(font
@@ -4066,7 +4066,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF 25V"
+		(property "Value" "100nF >=16V"
 			(at 43.18 68.326 90)
 			(effects
 				(font
@@ -4225,7 +4225,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF 25V"
+		(property "Value" "100nF >=16V"
 			(at 63.5 65.7606 90)
 			(effects
 				(font
@@ -6070,7 +6070,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF 25V"
+		(property "Value" "100nF >=16V"
 			(at 41.91 155.956 90)
 			(effects
 				(font
@@ -6514,7 +6514,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF 25V"
+		(property "Value" "100nF >=16V"
 			(at 62.23 153.3906 90)
 			(effects
 				(font
@@ -6608,7 +6608,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF 25V"
+		(property "Value" "100nF >=16V"
 			(at 43.18 111.506 90)
 			(effects
 				(font
@@ -7027,7 +7027,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF 25V"
+		(property "Value" "100nF >=16V"
 			(at 63.5 108.9406 90)
 			(effects
 				(font
